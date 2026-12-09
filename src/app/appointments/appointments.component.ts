@@ -337,7 +337,7 @@ export class AppointmentsComponent implements OnInit {
         this.guardandoCita = false;
         console.error('Error al agendar cita:', err);
         this.errorMensaje = err.status === 409
-          ? 'Esa hora acaba de ser reservada por otro paciente. Elige otra de las disponibles.'
+          ? 'Esa hora ya no está disponible o esta especialidad se quedó sin cupos. Elige otra de las disponibles.'
           : describirErrorHttp(err, 'registrar la cita médica');
         this.cargarDisponibilidad(true);
       }
